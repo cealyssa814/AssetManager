@@ -1,8 +1,9 @@
 package com.pluralsight;
 
-public class Asset {
-    private String description;
-    private String dateAcquired;
+public abstract class Asset {
+
+    private String description ;
+    private String dateAcquired ;
     private double originalCost;
 
     public Asset(String description, String dateAcquired, double originalCost) {
@@ -10,6 +11,7 @@ public class Asset {
         this.dateAcquired = dateAcquired;
         this.originalCost = originalCost;
     }
+
 
     public String getDescription() {
         return description;
@@ -35,7 +37,7 @@ public class Asset {
         this.originalCost = originalCost;
     }
 
-    public double getValue(){
-        return this.originalCost;
+    public double getValue() {
+        return originalCost;
     }
 }

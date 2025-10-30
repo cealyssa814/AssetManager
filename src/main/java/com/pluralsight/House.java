@@ -4,18 +4,16 @@ public class House extends Asset {
 
     private String address;
     private int condition;
-    private int squareFoot;
+    private int  squareFoot;
     private int lotSize;
 
 
-    public House(String description, String dateAcquired, Double originalCost,
-                 String address, int condition, int squareFoot, int lotSize) {
+    public House(String description, String dateAcquired, double originalCost, String address, int condition, int squareFoot, int lotSize) {
         super(description, dateAcquired, originalCost);
         this.address = address;
         this.condition = condition;
         this.squareFoot = squareFoot;
         this.lotSize = lotSize;
-
     }
 
     public String getAddress() {
@@ -50,25 +48,20 @@ public class House extends Asset {
         this.lotSize = lotSize;
     }
 
+    @Override
     public double getValue() {
-        double pricePerSquareFoot;
-        switch (condition) {
-            case 1:
-                pricePerSquareFoot = 180;
-                break;
-            case 2:
-                pricePerSquareFoot = 120;
-                break;
-            case 3:
-                pricePerSquareFoot = 90;
-                break;
-            case 4:
-                pricePerSquareFoot = 80;
-                break;
-            default:
-                pricePerSquareFoot = 0;
+        double pricePerSqFt;
+        switch(condition) {
+            case 1: pricePerSqFt = 180;
+                break; // excellent
+            case 2: pricePerSqFt = 130;
+                break; // good
+            case 3: pricePerSqFt = 90;
+                break;  // fair
+            case 4: pricePerSqFt = 80;
+                break;  // poor
+            default: pricePerSqFt = 0;
         }
-        return (pricePerSquareFoot * this.squareFoot) + (this.lotSize * 0.25);
+        return (squareFoot * pricePerSqFt) + (lotSize * 0.25);
     }
 }
-

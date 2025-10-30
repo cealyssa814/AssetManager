@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="cfe316bf-d1e8-4aa6-b0ac-299cef9f3de4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/java/com/pluralsight/Asset.java" beforeDir="false" afterPath="$PROJECT_DIR$/java/com/pluralsight/Asset.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java/com/pluralsight/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/java/com/pluralsight/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java/com/pluralsight/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/java/com/pluralsight/Vehicle.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "cealyssa814"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/cealyssa814/AssetManager.git",
+    "accountId": "b52d8e9f-8409-4f31-8573-41acb2218822"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="34k5gq29SRSzAqpkbUlc7TVH61G" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/alyssahollingsworth/pluralsight/workbook-5/AssetManager/src/main"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cfe316bf-d1e8-4aa6-b0ac-299cef9f3de4" name="Changes" comment="" />
+      <created>1761744845572</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761744845572</updated>
+    </task>
+    <servers />
+  </component>
+</project>

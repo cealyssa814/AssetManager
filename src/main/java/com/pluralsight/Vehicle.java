@@ -1,26 +1,19 @@
 package com.pluralsight;
 
+import java.time.LocalDate;
+
 public class Vehicle extends Asset{
 
-    //properties
     private String makeModel;
     private int year;
     private int odometer;
 
-
-    public Vehicle(String description, String dateAcquired, Double originalCost,
-                   String makeModel, int year, int odometer){
-
-        //has to be in order
+    public Vehicle(String description, String dateAcquired, double originalCost, String makeModel, int year, int odometer) {
         super(description, dateAcquired, originalCost);
         this.makeModel = makeModel;
         this.year = year;
         this.odometer = odometer;
-
     }
-
-
-    //getters and setters
 
     public String getMakeModel() {
         return makeModel;
@@ -46,4 +39,22 @@ public class Vehicle extends Asset{
         this.odometer = odometer;
     }
 
+    @Override
+    public double getValue() {
+        int currentYear = LocalDate.now().getYear();
+        int age = currentYear - year;
+        double value = getOriginalCost();
+
+        if (age <= 3) value -= value * 0.03 * age;
+        else if (age <= 6) value -= value * 0.06 * age;
+        else if (age <= 10) value -= value * 0.08 * age;
+        else value = 1000.0;
+
+        if (odometer > 100000 &&
+                !(makeModel.toUpperCase().contains("A") || makeModel.toUpperCase().contains("M"))) {
+            value *= 0.75;
+        }
+
+        return value;
+    }
 }
